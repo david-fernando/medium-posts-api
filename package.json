@@ -19,7 +19,7 @@
     "react": "19.2.4",
     "react-dom": "19.2.4",
     "sanitize-html": "^2.17.5",
-    "semver": "7.7.4",
+    "semver": "7.8.6",
     "@jridgewell/gen-mapping": "0.3.13"
   },
   "engines": {
